@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GUVI — My Profile</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="app-navbar">
+    <div class="nav-brand">
+      <div class="nav-logo-icon">G</div>
+      <span class="nav-logo-text">GUVI</span>
+    </div>
+    <div class="nav-right">
+      <div class="nav-user">
+        <div class="nav-avatar" id="nav-avatar">U</div>
+        <span class="nav-username" id="nav-name">User</span>
+      </div>
+      <button id="logoutBtn" class="btn-logout">Sign out</button>
+    </div>
+  </nav>
+
+  <!-- Page Body -->
+  <div class="profile-page">
+    <div class="profile-container">
+
+      <!-- Alert -->
+      <div id="alert-box" style="margin-bottom:16px;"></div>
+
+      <!-- Profile Header Card -->
+      <div class="profile-header-card">
+        <div class="profile-avatar-lg" id="profile-avatar-lg">U</div>
+        <div class="profile-header-info">
+          <h2 id="ph-name">—</h2>
+          <p id="ph-email">—</p>
+        </div>
+        <div class="profile-badge">● Active</div>
+      </div>
+
+      <!-- Details Card -->
+      <div class="profile-card">
+        <div class="profile-card-header">
+          <h5>Profile Details</h5>
+          <button id="editBtn" class="btn-edit">Edit Profile</button>
+        </div>
+        <div class="profile-card-body">
+
+          <!-- View Mode -->
+          <div id="view-mode">
+            <div class="detail-row">
+              <div class="detail-label"><div class="detail-icon">👤</div> Name</div>
+              <div class="detail-value" id="v-name">—</div>
+            </div>
+            <div class="detail-row">
+              <div class="detail-label"><div class="detail-icon">✉️</div> Email</div>
+              <div class="detail-value" id="v-email">—</div>
+            </div>
+            <div class="detail-row">
+              <div class="detail-label"><div class="detail-icon">🎂</div> Age</div>
+              <div class="detail-value" id="v-age">—</div>
+            </div>
+            <div class="detail-row">
+              <div class="detail-label"><div class="detail-icon">📅</div> Date of Birth</div>
+              <div class="detail-value" id="v-dob">—</div>
+            </div>
+            <div class="detail-row">
+              <div class="detail-label"><div class="detail-icon">📞</div> Contact</div>
+              <div class="detail-value" id="v-contact">—</div>
+            </div>
+            <div class="detail-row">
+              <div class="detail-label"><div class="detail-icon">🏠</div> Address</div>
+              <div class="detail-value" id="v-address">—</div>
+            </div>
+            <div class="detail-row">
+              <div class="detail-label"><div class="detail-icon">⚥</div> Gender</div>
+              <div class="detail-value" id="v-gender">—</div>
+            </div>
+          </div>
+
+          <!-- Edit Mode -->
+          <div id="edit-mode" style="display:none;">
+            <div class="edit-grid">
+              <div class="field-group">
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Your name"/>
+              </div>
+              <div class="field-group">
+                <label>Age</label>
+                <input type="number" id="age" placeholder="25" min="1" max="120"/>
+              </div>
+              <div class="field-group">
+                <label>Date of Birth</label>
+                <input type="date" id="dob"/>
+              </div>
+              <div class="field-group">
+                <label>Contact Number</label>
+                <input type="tel" id="contact" placeholder="+91 9876543210"/>
+              </div>
+              <div class="field-group">
+                <label>Gender</label>
+                <select id="gender">
+                  <option value="">Select gender</option>
+                  <option value="Male">Male</option>
+                  <option value="Female">Female</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="field-group full">
+                <label>Address</label>
+                <textarea id="address" rows="2" placeholder="Your address"></textarea>
+              </div>
+            </div>
+            <div class="edit-actions">
+              <button id="saveBtn" class="btn-save">Save Changes</button>
+              <button id="cancelBtn" class="btn-cancel">Cancel</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>
